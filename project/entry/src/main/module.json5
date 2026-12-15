@@ -1,0 +1,50 @@
+{
+  // 声明本工程唯一的应用模块。
+  "module": {
+    // 模块名称与工程级构建配置中的 entry 对应。
+    "name": "entry",
+    // 指定为可独立启动的入口模块。
+    "type": "entry",
+    // 指定默认启动的 Ability。
+    "mainElement": "EntryAbility",
+    // 本作业适配手机。
+    "deviceTypes": ["phone"],
+    // 安装应用时交付此模块。
+    "deliveryWithInstall": true,
+    // 使用普通安装形态。
+    "installationFree": false,
+    // 指向页面路由注册文件。
+    "pages": "$profile:main_pages",
+    // 注册 Stage 模型的 UIAbility。
+    "abilities": [
+      {
+        // 必须与 mainElement 一致。
+        "name": "EntryAbility",
+        // 指向实际的 ArkTS 启动类。
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        // 复用已有图标。
+        "icon": "$media:app_icon",
+        // 桌面入口使用应用名称。
+        "label": "$string:app_name",
+        // 指定手机竖屏。
+        "orientation": "portrait",
+        // 使用本地图片作为系统启动窗口图标。
+        "startWindowIcon": "$media:app_icon",
+        // 使用深色启动背景。
+        "startWindowBackground": "$color:start_background",
+        // 允许系统桌面启动此入口。
+        "exported": true,
+        // 声明桌面启动匹配条件。
+        "skills": [
+          {
+            // 系统桌面启动实体。
+            "entities": ["entity.system.home"],
+            // 系统桌面启动动作。
+            "actions": ["ohos.want.action.home"]
+          }
+        ]
+      }
+    ]
+  }
+}
+

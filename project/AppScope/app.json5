@@ -1,0 +1,17 @@
+{
+  // 配置整个应用的身份和桌面显示信息。
+  "app": {
+    // 设置本作业的唯一包名。
+    "bundleName": "com.example.bilihomework",
+    // 标明应用作者类型，可在交作业前改为自己的名字。
+    "vendor": "student",
+    // 设置供系统比较的整数版本号。
+    "versionCode": 1000000,
+    // 设置用户可读版本号。
+    "versionName": "1.0.0",
+    // 引用 AppScope 内已有的桌面图标。
+    "icon": "$media:app_icon",
+    // 引用下面定义的中文名称。
+    "label": "$string:app_name"
+  }
+}

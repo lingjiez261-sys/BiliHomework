@@ -1,0 +1,16 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Home",
+    "pages/VideoDetailPage",
+    "pages/CommentDetailPage",
+    "pages/LiveRoomPage",
+    "pages/RankPage",
+    "pages/WeeklyPage",
+    "pages/HistoryPage",
+    "pages/FavoritePage",
+    "pages/CreatorCenterPage",
+    "pages/AudioPage",
+    "pages/SearchPage"
+  ]
+}
